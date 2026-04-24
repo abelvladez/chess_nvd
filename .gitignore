@@ -1,0 +1,50 @@
+venv
+__pycache__
+# --- CẤU HÌNH PYTHON BẮT BUỘC ---
+# Các file bytecode đã biên dịch (giúp app chạy nhanh hơn nhưng không cần lưu)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- MÔI TRƯỜNG ẢO (VIRTUAL ENVIRONMENTS) ---
+# Đây là phần quan trọng nhất để tránh nặng Repo
+.venv/
+venv/
+ENV/
+env/
+bin/
+lib/
+include/
+
+# --- CẤU HÌNH PHÂN TÍCH VÀ TEST ---
+# Thư mục sinh ra khi chạy pytest hoặc coverage
+.pytest_cache/
+.coverage
+htmlcov/
+nosetests.xml
+.tox/
+.nox/
+
+# --- ĐÓNG GÓI VÀ PHÂN PHỐI (DISTRIBUTION) ---
+# Thư mục sinh ra khi build thư viện
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- BIẾN MÔI TRƯỜNG & DỮ LIỆU NHẠY CẢM ---
+# Cực kỳ quan trọng: Không bao giờ push file chứa API Key
+.env
+.flaskenv
+*.secret
+
+# --- CẤU HÌNH IDE (TÙY CHỌN) ---
+# Nếu bạn dùng Cursor, VS Code hoặc PyCharm
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- HỆ ĐIỀU HÀNH ---
+.DS_Store
+Thumbs.db
